@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "W7XCV2Z9X2.com.hackathon.digitalfrontiers.wallet",
+        "paths": [ "*" ]
+      }
+    ]
+  }
+}
